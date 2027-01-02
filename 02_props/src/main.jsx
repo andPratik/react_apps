@@ -5,8 +5,8 @@ import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <div className="bg-amber-100">
+    {/* <div className="bg-amber-100"> */}
     <App />
-    </div>
+    {/* </div> */}
   </StrictMode>,
 )
